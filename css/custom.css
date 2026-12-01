@@ -498,6 +498,10 @@ p.blockquote-author {
   opacity: 0.8;
 }
 
+.references ol li:before {
+  opacity: 0.5;
+}
+
 .references ol li p {
   padding-left: 0px; 
   font-size: 0.9rem; 
